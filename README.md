@@ -52,6 +52,10 @@
 </p>
 
 <p align="center">
+  <b>Sayt yasash bo'yicha buyurtma uchun Telegram orqali murojaat qiling</b>
+</p>
+
+<p align="center">
   <a href="https://t.me/aripoff_4643">
     <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" />
   </a>
