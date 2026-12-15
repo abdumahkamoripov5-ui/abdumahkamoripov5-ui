@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a0a0a"/>
+      <stop offset="1" stop-color="#1c1c1c"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFD700"/>
+      <stop offset="0.5" stop-color="#FFC300"/>
+      <stop offset="1" stop-color="#FFAA00"/>
+    </linearGradient>
+    <style>
+      .title { font: 700 64px 'Segoe UI', Arial, sans-serif; letter-spacing: 6px; fill: url(#gold); }
+      .sub { font: 400 26px 'Consolas', 'Courier New', monospace; fill: #FFD700; opacity: 0.85; }
+      .wave { fill: none; stroke: #FFC300; stroke-width: 2; opacity: 0.35; }
+      .fade { animation: fade 2.5s ease-in both; }
+      @keyframes fade { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+    </style>
+  </defs>
+
+  <rect width="1000" height="300" rx="20" fill="url(#bg)"/>
+
+  <!-- decorative waves -->
+  <path class="wave" d="M0 230 Q 125 200 250 230 T 500 230 T 750 230 T 1000 230"/>
+  <path class="wave" d="M0 250 Q 125 220 250 250 T 500 250 T 750 250 T 1000 250"/>
+  <path class="wave" d="M0 270 Q 125 240 250 270 T 500 270 T 750 270 T 1000 270"/>
+
+  <!-- sword (saber) emblem -->
+  <g class="fade" transform="translate(120,150)">
+    <line x1="-60" y1="60" x2="60" y2="-60" stroke="url(#gold)" stroke-width="8" stroke-linecap="round"/>
+    <line x1="-60" y1="-60" x2="60" y2="60" stroke="url(#gold)" stroke-width="8" stroke-linecap="round"/>
+    <line x1="-30" y1="-30" x2="30" y2="30" stroke="#FFD700" stroke-width="0"/>
+    <circle r="78" fill="none" stroke="#FFD700" stroke-width="2" opacity="0.5"/>
+  </g>
+
+  <g class="fade">
+    <text x="230" y="140" class="title">ABDULLOH</text>
+    <text x="232" y="190" class="sub">Web Developer | Python &amp; Java | AI Engineering</text>
+  </g>
+</svg>
