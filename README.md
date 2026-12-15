@@ -10,6 +10,7 @@
 
 ### About Me
 
+- Student at **Sharqshunoslik universiteti**
 - I'm learning and building with **Python & Java**
 - I develop **Websites and Web Apps**
 - Exploring **AI Engineering** and practical machine learning
