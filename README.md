@@ -25,6 +25,20 @@
 
 ---
 
+### Loyihalar
+
+| Loyiha | Nima | Stack |
+|---|---|---|
+| [Turkiy yozma yodgorliklar](https://github.com/abdumahkamoripov5-ui/turkiy_yozma_yodgorliklar) · [demo](https://turkiy-meros.vercel.app) | VII–XI asr turkiy yodgorliklarining elektron korpusi | Django · React |
+| [O'zbek-Xitoy korpusi](https://github.com/abdumahkamoripov5-ui/ozbek-xitoy-korpusi) | 10 000 gaplik o'zbekcha-xitoycha parallel korpus (HSK 1–3), pinyin va ovoz bilan | JavaScript |
+| [Video ta'lim platformasi](https://github.com/abdumahkamoripov5-ui/video-talim-platformasi) · [demo](https://video-talim-platformasi.vercel.app) | O'zbek tilidagi video kurslar, obuna, to'lovlar va o'quv progressini kuzatish | React · Django |
+| [Konferensiya sayti](https://github.com/abdumahkamoripov5-ui/konferensiya-sayti) · [demo](https://konferensiya-sayti.vercel.app) | Xalqaro ilmiy konferensiya uchun veb-sayt, hujjatlar tekshiruvi va CSRF himoyasi bilan | Python · Flask |
+| [TDShU navbat tizimi](https://github.com/abdumahkamoripov5-ui/tdshu-navbat) | TDShU Registrator ofisi uchun elektron navbat tizimi | JavaScript |
+| [MyAI](https://github.com/abdumahkamoripov5-ui/myai) | O'zbekcha sintetik ma'lumotlar bilan AI modelni o'qitish tajribalari | Python |
+| [MyAI Web](https://github.com/abdumahkamoripov5-ui/myai-web) · [demo](https://myai-web-psi.vercel.app) | MyAI uchun veb-interfeys | TypeScript |
+
+---
+
 ### Tech Stack
 
 <p align="center">
