@@ -17,6 +17,13 @@
 
 ---
 
+### Experience
+
+- **Mohirdev**: Data bo'yicha stajyor
+  - O'zbek tilidagi AI (sun'iy intellekt) loyihasi ustida ma'lumotlar bilan ishlash
+
+---
+
 ### Tech Stack
 
 <p align="center">
