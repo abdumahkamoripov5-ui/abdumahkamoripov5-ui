@@ -63,10 +63,6 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=abdumahkamoripov5-ui&background=00000000&ring=FFD700&fire=FFC300&currStreakLabel=FFD700&sideLabels=FFD700&dates=FFD700&currStreakNum=FFD700&sideNums=FFD700&border=FFD700" />
-</p>
-
-<p align="center">
   <b>Sayt yasash bo'yicha buyurtma uchun Telegram orqali murojaat qiling</b>
 </p>
 
