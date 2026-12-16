@@ -11,8 +11,6 @@
     <style>
       .title { font: 700 60px 'Segoe UI', Arial, sans-serif; letter-spacing: 5px; fill: url(#gold); }
       .sub { font: 400 24px Consolas, 'Courier New', monospace; fill: #22ff88; opacity: 0.9; }
-      .fade { animation: fade 2.5s ease-in both; }
-      @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
     </style>
   </defs>
   <rect width="1000" height="300" rx="20" fill="#000"/>
@@ -915,7 +913,7 @@
     <text x="1008" y="304" fill="#22ff88" fill-opacity="0.12">0</text>
   </g>
   <rect width="1000" height="300" rx="20" fill="url(#vig)"/>
-  <g class="fade">
+  <g>
     <text x="90" y="150" class="title">ABDULLOH</text>
     <text x="92" y="195" class="sub">&gt; Web Developer | Python &amp; Java | AI Engineering_</text>
   </g>
